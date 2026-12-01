@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" role="img" aria-labelledby="t d">
+  <title id="t">旧版口味簇和新版口味主题的区别</title>
+  <desc id="d">旧版：每本书只能放进一摞，分出来的常是“哔咔的书”“长篇”这种分组。新版：每本书按比例同时属于几种口味，比如六成纯爱、三成姐姐、一成奇幻。</desc>
+  <style>
+    text{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;fill:#2f2a24}
+    .h{font-size:17px;font-weight:700}
+    .s{font-size:12.5px;fill:#6b6157}
+    .lb{font-size:13px;font-weight:700}
+    .panel{fill:#fffaf2;stroke:#d9cbb8;stroke-width:1.5}
+    .pile{fill:#efe6d8;stroke:#cdbda6;stroke-width:1.2}
+    .book{fill:#fff3d1;stroke:#e0b84a;stroke-width:1.5}
+  </style>
+  <rect width="760" height="270" rx="14" fill="#f6f1ea"/>
+
+  <rect class="panel" x="16" y="16" width="356" height="238" rx="12"/>
+  <text class="h" x="36" y="46">旧版：分成几摞（k-means）</text>
+  <text class="s" x="36" y="68">每本书只能进一摞</text>
+  <rect class="pile" x="36" y="88" width="96" height="70" rx="8"/>
+  <text class="lb" x="84" y="118" text-anchor="middle">哔咔的书</text>
+  <text class="s" x="84" y="140" text-anchor="middle">几乎全来自哔咔</text>
+  <rect class="pile" x="146" y="88" width="96" height="70" rx="8"/>
+  <text class="lb" x="194" y="118" text-anchor="middle">长篇·全彩</text>
+  <text class="s" x="194" y="140" text-anchor="middle">篇幅和颜色</text>
+  <rect class="pile" x="256" y="88" width="96" height="70" rx="8"/>
+  <text class="lb" x="304" y="118" text-anchor="middle">短篇·同人</text>
+  <text class="s" x="304" y="140" text-anchor="middle">也是格式</text>
+  <text class="s" x="36" y="190">分出来的是“哪个站”“多长”，</text>
+  <text class="s" x="36" y="210">不是“喜欢什么”；换个随机种子，</text>
+  <text class="s" x="36" y="230">一半的书会换到别的摞。</text>
+
+  <rect class="panel" x="388" y="16" width="356" height="238" rx="12"/>
+  <text class="h" x="408" y="46">新版：几种味道（NMF）</text>
+  <text class="s" x="408" y="68">一本书可以同时带几种味道</text>
+  <rect class="book" x="408" y="88" width="72" height="96" rx="6"/>
+  <text class="lb" x="444" y="140" text-anchor="middle">某一本</text>
+  <rect x="500" y="98" width="132" height="18" rx="4" fill="#e0b84a"/>
+  <text class="s" x="640" y="112">纯爱 60%</text>
+  <rect x="500" y="126" width="66" height="18" rx="4" fill="#e8c97a"/>
+  <text class="s" x="574" y="140">姐姐 30%</text>
+  <rect x="500" y="154" width="22" height="18" rx="4" fill="#f0dca8"/>
+  <text class="s" x="530" y="168">奇幻 10%</text>
+  <text class="s" x="408" y="210">先去掉“长篇”“全彩”这种格式标签，</text>
+  <text class="s" x="408" y="230">每次算出来都一样，味道是真的口味。</text>
+</svg>
